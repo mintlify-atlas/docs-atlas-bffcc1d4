@@ -1,0 +1,55 @@
+{
+  "projectType": "saas",
+  "projectName": "Bloc de Notas",
+  "projectDescription": "A web-based notepad and calendar application built with Express.js and PostgreSQL for creating and managing notes.",
+  "theme": "almond",
+  "primaryColor": "#4A7C59",
+  "lightColor": "#E8F5E9",
+  "darkColor": "#1B4332",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Features",
+            "pages": ["features/notes", "features/calendar"]
+          },
+          {
+            "group": "Setup",
+            "pages": ["setup/installation", "setup/database", "setup/configuration"]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Cards API",
+            "pages": ["api-reference/overview", "api-reference/cards/list", "api-reference/cards/create", "api-reference/cards/update", "api-reference/cards/delete"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Create and manage note cards",
+    "Calendar-based organization",
+    "PostgreSQL database persistence",
+    "RESTful API with Express.js",
+    "CORS-enabled for frontend integration",
+    "Simple HTML frontend interface"
+  ],
+  "publicApiSurface": [
+    "GET /cards - List all cards",
+    "POST /cards - Create a new card",
+    "PUT /cards/:id - Update a card",
+    "DELETE /cards/:id - Delete a card",
+    "Express.js server on configurable port",
+    "PostgreSQL connection via pg module"
+  ]
+}
